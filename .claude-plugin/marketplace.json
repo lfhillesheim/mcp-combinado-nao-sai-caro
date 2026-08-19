@@ -1,0 +1,16 @@
+{
+  "name": "combinado-nao-sai-caro",
+  "owner": {
+    "name": "Combinado Não Sai Caro",
+    "email": "contato@contratocombinado.com.br",
+    "url": "https://contratocombinado.com"
+  },
+  "plugins": [
+    {
+      "name": "combinado-nao-sai-caro",
+      "source": "./",
+      "description": "Contratos brasileiros dentro da conversa: leitura cláusula a cláusula com risco e citação conferida, contraproposta pronta e assinatura com validade jurídica."
+    }
+  ],
+  "description": "Plugin oficial do Combinado Não Sai Caro: contratos brasileiros dentro da conversa, com leitura ancorada em cláusula, contraproposta e assinatura."
+}

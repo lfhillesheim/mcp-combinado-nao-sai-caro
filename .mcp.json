@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "combinado-nao-sai-caro": {
+      "type": "http",
+      "url": "https://api.contratocombinado.com/mcp/"
+    }
+  }
+}

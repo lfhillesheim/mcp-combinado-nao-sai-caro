@@ -39,6 +39,7 @@ Você também pode adicionar o servidor direto, sem este repositório:
 - **Claude (web e desktop)**: Configurações, Conectores, Adicionar conector personalizado,
   e cole `https://api.contratocombinado.com/mcp/`.
 - **Claude Code**: `claude mcp add --transport http combinado https://api.contratocombinado.com/mcp/`
+  (a conexão pede a chave `cnsc_uk_` no primeiro uso; também dá para passar `--header "Authorization: Bearer cnsc_uk_SUACHAVE"`)
 
 Nesse caminho você fica sem as skills e sem os comandos, só com as ferramentas.
 

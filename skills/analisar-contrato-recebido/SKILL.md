@@ -49,14 +49,14 @@ Não transforme isso em interrogatório: se ela já disse parte disso, não perg
    e `perguntas_pendentes`. Se houver pergunta pendente, leve-a à pessoa e responda com
    `answer_questions`.
 3. **Apresente o resultado nesta ordem**, curto:
-   - **UMA decisão.** Uma só: assinar, negociar antes, ou procurar advogado. Se o
-     `get_contract` trouxer a decisão pronta, use a dele e não crie uma segunda. Diga em
-     uma frase por que.
-   - **A relação.** Quando vier `relacao` (consumo, empresarial, trabalho, entre
+   Os campos abaixo vêm em `resumo_executivo` do `get_contract`.
+   - **UMA decisão.** Uma só: assinar, negociar antes, ou procurar advogado. Use a de
+     `decisao` (`codigo` e `frase`) e não crie uma segunda. Diga em uma frase por que.
+   - **A relação.** Quando vier `relacao` (`natureza`: consumo, empresarial, trabalho, entre
      particulares, e se é adesão), diga qual é: ela decide quais regras protegem a pessoa.
      Se a classificação parecer errada para o caso que ela contou, diga isso.
    - **Os prazos que correm** (`prazos`). Cada um com o que é e até quando. **Diga sempre
-     a ressalva**: a conta parte da data escrita no documento, e a data real de
+     a ressalva** (`prazos_ressalva`): a conta parte da data escrita no documento, e a data real de
      assinatura, entrega ou recebimento pode ser outra. Pergunte a data real e refaça a
      conta com ela. Se um prazo já passou, diga, sem dramatizar.
    - **O que está a favor dela** (`a_favor`, até 3 pontos). Contrato quase nunca é só
@@ -69,11 +69,15 @@ Não transforme isso em interrogatório: se ela já disse parte disso, não perg
    (comprovantes, conversas, datas), o que combinar por escrito com a outra parte, e o
    que não vale mais pedir porque já passou. Não proponha "renegociar tudo" como se o
    contrato ainda estivesse aberto; proponha aditivo ou conversa, com o que vale pedir.
-5. **Se faltar anexo.** Quando o `get_contract` trouxer `anexos_citados_ausentes`, diga
+5. **Documento que não entrou.** `documentos_de_apoio` traz `{nome, status}` de cada documento
+   juntado. Com `sem_texto` ou `falhou`, diga que aquele documento não foi lido e que a
+   conclusão não o considerou; peça uma versão legível (PDF com texto ou foto nítida).
+6. **Se faltar anexo.** Quando o `get_contract` trouxer `anexos_citados_ausentes`, diga
    quais documentos o contrato cita e não foram lidos, e que a decisão pode mudar com
    eles. Peça os arquivos e anexe cada um com `attach_supporting_document`; com
-   `reanalisar` ligado, a leitura roda de novo já com o documento. Avise que a reanálise
-   pode gastar do plano e confirme antes. Se ela não tiver o documento, diga que a
+   `reanalisar` ligado, a leitura roda de novo já com o documento. A reanálise não gasta
+   contrato do plano, mas tem limite (3 por contrato em 24 h, uma de cada vez): junte todos
+   os documentos antes e peça a reanálise só no último. Se ela não tiver o documento, diga que a
    conclusão vale só sobre o que foi lido.
 
 Depois da leitura, perguntas soltas sobre o contrato vão para `ask_contract`, que responde

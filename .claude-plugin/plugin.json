@@ -9,11 +9,11 @@
     "email": "contato@contratocombinado.com.br",
     "url": "https://contratocombinado.com"
   },
-  "homepage": "https://contratocombinado.com/#/assistentes",
+  "homepage": "https://contratocombinado.com/assistentes",
   "repository": "https://github.com/lfhillesheim/mcp-combinado-nao-sai-caro",
   "documentationUrl": "https://github.com/lfhillesheim/mcp-combinado-nao-sai-caro#readme",
   "supportUrl": "mailto:contato@contratocombinado.com.br",
-  "privacyPolicyUrl": "https://contratocombinado.com/#/privacidade",
+  "privacyPolicyUrl": "https://contratocombinado.com/privacidade",
   "license": "MIT",
   "keywords": ["contratos", "juridico", "brasil", "legal", "assinatura", "lgpd", "prazos"],
   "network": { "hosts": ["api.contratocombinado.com"] }

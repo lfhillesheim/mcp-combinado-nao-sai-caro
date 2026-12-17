@@ -2,16 +2,19 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "combinado-nao-sai-caro",
   "displayName": "Combinado Não Sai Caro",
-  "version": "1.0.0",
-  "description": "Contratos brasileiros dentro da conversa: ler um contrato recebido cláusula a cláusula com risco e citação conferida, montar contraproposta e pedir assinatura com validade jurídica.",
+  "version": "1.1.0",
+  "description": "Contratos brasileiros dentro da conversa: ler um contrato recebido cláusula a cláusula com risco e citação conferida, montar contraproposta, pedir assinatura com validade jurídica e acompanhar os prazos que correm.",
   "author": {
     "name": "Combinado Não Sai Caro",
     "email": "contato@contratocombinado.com.br",
     "url": "https://contratocombinado.com"
   },
-  "homepage": "https://contratocombinado.com/#/assistentes",
+  "homepage": "https://contratocombinado.com/assistentes",
   "repository": "https://github.com/lfhillesheim/mcp-combinado-nao-sai-caro",
+  "documentationUrl": "https://github.com/lfhillesheim/mcp-combinado-nao-sai-caro#readme",
+  "supportUrl": "mailto:contato@contratocombinado.com.br",
+  "privacyPolicyUrl": "https://contratocombinado.com/privacidade",
   "license": "MIT",
-  "keywords": ["contratos", "juridico", "brasil", "legal", "assinatura", "lgpd"],
-  "mcpServers": "./.mcp.json"
+  "keywords": ["contratos", "juridico", "brasil", "legal", "assinatura", "lgpd", "prazos"],
+  "network": { "hosts": ["api.contratocombinado.com"] }
 }

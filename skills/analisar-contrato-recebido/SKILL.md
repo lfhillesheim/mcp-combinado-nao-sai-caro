@@ -58,8 +58,9 @@ Não transforme isso em interrogatório: se ela já disse parte disso, não perg
    resto. Os campos abaixo vêm em `resumo_executivo` do `get_contract`.
    - **UMA decisão.** Uma só: assinar, negociar antes, ou procurar advogado. Use a de
      `decisao` (`codigo` e `frase`) e não crie uma segunda. Diga em uma frase por que. Para
-     quem já assinou, "assinar" não faz sentido: traduza `assinar_ciente` por "seguir em
-     frente ciente dos pontos" e `negociar_antes` por "pedir um aditivo ou uma conversa",
+     quem já assinou, "assinar" não faz sentido: traduza `pode_assinar` por "seguir em
+     frente", `assinar_ciente` por "seguir em frente ciente dos pontos" e `negociar` por
+     "pedir um aditivo ou uma conversa",
      sem mudar o sentido da decisão. Se a decisão for procurar especialista e
      `pontos_para_advogado` vier vazio, diga isso e formule você a pergunta para o advogado,
      deixando claro que ela é sua e não da ferramenta.
